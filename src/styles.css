@@ -1,1 +1,50 @@
-/* You can add global styles to this file, and also import other style files */
+body{
+    background-color:blanchedalmond;
+}
+.card{
+    border: none;
+    background: #fffaf5;
+    margin-top: 40px;
+    padding: 10px 0;
+}
+
+.card-header{
+    background: transparent;
+    border: none;
+    color: #8b5e3c;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.card-body{
+    padding: 20px;
+}
+
+.card-title{
+    color: #4a2c1a;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.card-text{
+    color: #777;
+    font-size: 0.95rem;
+}
+
+.btn-primary{
+    background-color: #8b5e3c;
+    border: none;
+    border-radius: 25px;
+    padding: 8px 20px;
+}
+
+.btn-primary:hover{
+    background-color: #6b4226;
+}
+
+.card-footer{
+    background: transparent;
+    border-top: 1px solid #e5d3c5;
+    min-height: 20px;
+}

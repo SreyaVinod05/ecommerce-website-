@@ -1,0 +1,9 @@
+.custom-navbar{
+    background-color: #A67B5B ;
+}
+
+.custom-navbar .navbar-brand,
+.custom-navbar .nav-link{
+    color: #F8F1E5 ;
+    font-weight: 500;
+}

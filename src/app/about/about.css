@@ -1,0 +1,6 @@
+/* ensure extra gap between accordion and footer on About page */
+app-accordion {
+	display: block;
+	margin-bottom: 250px;
+}
+

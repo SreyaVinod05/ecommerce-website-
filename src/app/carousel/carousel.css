@@ -1,0 +1,14 @@
+p{
+  font-style:italic;
+  font-size: 20px;
+}
+h5{
+    font-size: 30px;
+    font-style:italic;
+    font-weight: bold;
+    color: #edd56c ;
+}
+.carousel-item img {
+  height: 70vh;        
+  object-fit: cover;
+}

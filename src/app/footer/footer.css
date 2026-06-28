@@ -1,0 +1,10 @@
+
+/* space above footer */
+.footer-card {
+  margin-top: 60px;
+}
+
+/* optional light clean look */
+.footer-card {
+  border-top: 1px solid #eee;
+}
